@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registration - Online Course Registration Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <span class="fs-4 fw-bold">INSTITUTE</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-5" style="background: linear-gradient(90deg, rgba(13,110,253,.20), rgba(0,0,0,.0)), url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=60') center/cover no-repeat;">
+    <div class="container">
+      <h1 class="fw-bold text-white">Course Registration</h1>
+      <p class="text-white-50 mb-0">Fill in the form to reserve your seat.</p>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body p-4 p-md-5">
+              <h2 class="fw-bold mb-3">Register Online</h2>
+
+              <div id="successAlert" class="alert alert-success d-none" role="alert">
+                <div class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill fs-4"></i>
+                  <div>
+                    <div class="fw-semibold">Registration submitted successfully!</div>
+                    <div class="small text-success-emphasis">We will contact you shortly.</div>
+                  </div>
+                </div>
+              </div>
+
+              <form id="registrationForm" enctype="multipart/form-data">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Student Name</label>
+                    <input type="text" class="form-control" name="studentName" required />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" name="email" required />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Mobile Number</label>
+                    <input type="tel" class="form-control" name="mobile" required />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Gender</label>
+                    <select class="form-select" name="gender" required>
+                      <option value="" selected disabled>Select</option>
+                      <option>Male</option>
+                      <option>Female</option>
+                      <option>Other</option>
+                      <option>Prefer not to say</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Course Selection</label>
+                    <select class="form-select" name="course" required>
+                      <option value="" selected disabled>Select a course</option>
+                      <option>Web Development</option>
+                      <option>Python Programming</option>
+                      <option>Data Science</option>
+                      <option>AI & Machine Learning</option>
+                      <option>Java Programming</option>
+                      <option>Cloud Computing</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Qualification</label>
+                    <input type="text" class="form-control" name="qualification" required />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Upload Resume</label>
+                    <input type="file" class="form-control" name="resume" accept="application/pdf,.pdf,.doc,.docx" required />
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Address</label>
+                    <textarea class="form-control" name="address" rows="3" required></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="" id="terms" required />
+                      <label class="form-check-label" for="terms">
+                        I agree to the <a href="#" class="text-decoration-none">Terms & Conditions</a>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary btn-lg w-100"><i class="bi bi-send me-2"></i>Submit Registration</button>
+                    <p class="text-muted small mt-2 mb-0">This demo stores data only in your browser (no server submission).</p>
+                  </div>
+                </div>
+              </form>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <h5 class="fw-bold">Address</h5>
+          <p class="text-white-50 mb-0">123 Learning Street, Tech City, India</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="fw-bold">Contact</h5>
+          <p class="text-white-50 mb-0">Phone: +91 98765 43210<br/>Email: info@institute.com</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="fw-bold">Social Media</h5>
+          <div class="d-flex gap-3">
+            <a class="text-white-50" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a class="text-white-50" href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+            <a class="text-white-50" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a class="text-white-50" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-top border-white border-opacity-25 mt-3 pt-3 text-white-50 small">
+        © <span id="year"></span> Online Course Registration Portal
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Login</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="name@example.com" />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" placeholder="••••••••" />
+            </div>
+            <button type="button" class="btn btn-primary w-100" data-bs-dismiss="modal">Login</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('registrationForm');
+    const alertBox = document.getElementById('successAlert');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      // Basic validation
+      const terms = document.getElementById('terms');
+      if (!terms.checked) {
+        terms.focus();
+        return;
+      }
+
+      alertBox.classList.remove('d-none');
+      alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      form.reset();
+    });
+  </script>
+</body>
+</html>
+
